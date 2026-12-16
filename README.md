@@ -1,16 +1,130 @@
-<h1 align="center">¡Hola!👋, soy Joaquín Clark =)</h1>
-<h3 align="center">Apasionado ingeniero en informática de Chile.</h3>
 
-- 🌐 Visita mi portafolio WEB: <a href="https://jignacioc.github.io/portafolio/">¡Clickeame!</a>
-- 🔭 Buscando crecer profesional y personalmente!
-- 🌱 Actualmente trabajo como DevOps + Backend Developer
-- 👯 Buscando colaborar en proyectos Python
-- 📫 ¿Como contactarme?: joaquinignacioclark@gmail.com o clickea aquí: <a href="https://wa.me/+56948813772">Whatsapp</a>.
-- ⚡ Apasionado por los videojuegos!
-  
-<h3 align="left">Lenguajes y herramientas: </h3>
-<p align="left"> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="[https://www.w3schools.com/css/](https://getbootstrap.com/)" target="_blank" rel="noreferrer"> <img src="https://obscureproblemsandgotchas.com/wp-content/uploads/2018/06/bootstrap-stack-e1530246058846.png" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.oracle.com/cl/database/technologies/appdev/sqldeveloper-landing.html"><img src="https://www.freeiconspng.com/thumbs/sql-server-icon-png/sql-server-icon-png-28.png" alt="" width="40" height="40"></a> <a href="https://www.djangoproject.com/"><img src="https://icon-library.com/images/django-icon/django-icon-0.jpg" alt="" class="img" width="40" height="40"></a> <a href="https://ionicframework.com/"><img src="https://victorpastor.com/wp-content/uploads/2020/11/logo.png" alt="" width="40" height="40"></a>
+<div align="center">
 
+# Joaquín Ignacio Clark
 
+### Software Engineer · Backend Developer · AI Engineering
 
+Ingeniero en Informática | Santiago, Chile 🇨🇱
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jignacioc.github.io/portafolio/)
+[![Email](https://img.shields.io/badge/Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaquinignacioclark@gmail.com)
+
+</div>
+
+---
+
+## Sobre mí
+
+Soy Ingeniero en Informática especializado en desarrollo backend, arquitectura de software e integración de inteligencia artificial.
+
+Tengo experiencia construyendo soluciones de principio a fin, desde el diseño de la arquitectura y procesamiento de datos hasta el despliegue y monitoreo en producción.
+
+Me interesa desarrollar productos que resuelvan problemas reales, tomando decisiones técnicas que consideren rendimiento, escalabilidad, mantenibilidad y necesidades del negocio.
+
+Actualmente trabajo en proyectos que combinan ingeniería de software, automatización y agentes de inteligencia artificial.
+
+## Stack tecnológico
+
+### Backend
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-252525?style=for-the-badge)
+
+### Bases de datos y procesamiento
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Inteligencia artificial
+
+![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+- Desarrollo de agentes conversacionales.
+- Orquestación de flujos con LLMs.
+- Memoria conversacional y persistencia de contexto.
+- Integración de herramientas y APIs externas.
+- Evaluación y validación de respuestas.
+- Desarrollo asistido por Claude Code y Codex.
+
+### Infraestructura y observabilidad
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+---
+
+## Proyectos destacados
+
+### SUXEN — AI Conversational Infrastructure
+
+Fundador y desarrollador de una plataforma SaaS que conecta negocios con sus clientes mediante agentes de inteligencia artificial.
+
+- Arquitectura multi-tenant.
+- Agentes conversacionales con memoria persistente.
+- Integración con WhatsApp Cloud API.
+- Gestión automatizada de reservas y servicios.
+- Integración con Google Calendar.
+- Panel de administración y gestión de clientes.
+- Infraestructura y despliegue de servicios.
+
+**Stack:** Python · Django · PostgreSQL · React · LangGraph · Docker
+
+[Conoce SUXEN](https://suxen.cl)
+
+### Plataforma de telemetría e infraestructura crítica
+
+Responsable principal del desarrollo de una solución de monitoreo orientada a infraestructura crítica, incluyendo centros de datos, minería y edificios.
+
+- Captura y procesamiento asíncrono de datos.
+- Buffer de datos mediante Redis.
+- Persistencia masiva mediante operaciones bulk en PostgreSQL.
+- Integración con protocolos industriales Modbus y SNMP.
+- Monitoreo, alertas y visualización de métricas.
+- Desarrollo de APIs y servicios backend.
+
+**Stack:** Python · Django · Redis · PostgreSQL · Prometheus · Grafana · Docker
+
+---
+
+## Áreas de interés
+
+- Software Architecture & System Design
+- Backend Engineering
+- AI Agents & LLM Applications
+- Distributed Systems
+- Product Engineering
+- SaaS Development
+- Automation & Observability
+
+---
+
+## Contacto
+
+Actualmente abierto a oportunidades profesionales en desarrollo de software, ingeniería backend e inteligencia artificial.
+
+- Portfolio: [jignacioc.github.io/portafolio](https://jignacioc.github.io/portafolio/)
+- Email: [joaquinignacioclark@gmail.com](mailto:joaquinignacioclark@gmail.com)
+- Ubicación: Santiago, Chile
+
+<div align="center">
+
+**Building software. Solving problems. Always learning.**
+
+</div>
